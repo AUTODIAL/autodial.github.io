@@ -20,6 +20,7 @@
 
     activeDialog = dialog;
     returnFocus = trigger;
+    trigger.setAttribute("aria-expanded", "true");
     dialog.hidden = false;
     document.body.classList.add("member-dialog-open");
 
@@ -34,7 +35,10 @@
     activeDialog = null;
     document.body.classList.remove("member-dialog-open");
 
-    if (returnFocus) returnFocus.focus();
+    if (returnFocus) {
+      returnFocus.setAttribute("aria-expanded", "false");
+      returnFocus.focus();
+    }
     returnFocus = null;
   }
 

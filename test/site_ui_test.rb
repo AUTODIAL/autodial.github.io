@@ -98,9 +98,15 @@ class SiteUiTest < Minitest::Test
 
   def test_member_dialog_supports_mouse_and_backdrop_interactions
     navigate("/group_members")
+    assert_equal "none", portrait_state("yutong-liu").fetch("filter")
+    assert_equal "false", portrait_state("yutong-liu").fetch("expanded")
     browser.click('[data-member-id="yutong-liu"]')
 
     state = wait_for_dialog_image("yutong-liu")
+    assert_equal "true", portrait_state("yutong-liu").fetch("expanded")
+    assert browser.wait_until(timeout: 2) {
+      portrait_state("yutong-liu").fetch("shadow").include?("rgb(234, 88, 12) 0px 0px 0px 3px")
+    }
     assert_equal false, state.fetch("hidden")
     assert_equal "Yutong Liu", state.fetch("name")
     assert_equal "Post Doc", state.fetch("role")
@@ -115,6 +121,7 @@ class SiteUiTest < Minitest::Test
 
     browser.execute('document.getElementById("member-dialog-yutong-liu").click();')
     assert dialog_hidden?("yutong-liu"), "Clicking the backdrop must close the dialog"
+    assert_equal "false", portrait_state("yutong-liu").fetch("expanded")
     assert_equal "yutong-liu", focused_member_id
 
     browser.click('[data-member-id="yutong-liu"]')
@@ -271,6 +278,14 @@ class SiteUiTest < Minitest::Test
 
   def focused_member_id
     browser.execute("return document.activeElement.dataset.memberId || null;")
+  end
+
+  def portrait_state(member_id)
+    browser.execute(<<~JS, member_id)
+      const trigger = document.querySelector(`[data-member-id="${arguments[0]}"]`);
+      const style = getComputedStyle(trigger.querySelector(".person-photo"));
+      return {expanded: trigger.getAttribute("aria-expanded"), filter: style.filter, shadow: style.boxShadow};
+    JS
   end
 
   def active_element
