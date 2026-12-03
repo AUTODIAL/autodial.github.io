@@ -170,6 +170,19 @@ class RenderedSiteTest < Minitest::Test
     end
   end
 
+  def test_contact_page_pairs_visit_details_with_a_pinned_map
+    document = parse("contact.html")
+    assert document.at_css('.contact-intro a[href="mailto:jason.hattrick.simpers@utoronto.ca"]')
+    assert_includes document.at_css(".contact-visit address").text, "184 College Street"
+
+    map = document.at_css(".contact-visit__map iframe")
+    refute_nil map
+    assert_equal "lazy", map["loading"]
+    assert_includes map["title"], "MJ54+M3"
+    assert_includes map["src"], "q=MJ54%2BM3%2C%20Toronto%2C%20Ontario"
+    assert document.at_css('a[href^="https://www.google.com/maps/dir/?api=1"]'), "Missing directions link outside the map"
+  end
+
   def test_interactive_controls_have_accessible_names_and_safe_new_tabs
     each_primary_page do |path, document, _expected|
       document.css("a, button").each do |control|

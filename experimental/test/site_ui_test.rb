@@ -113,6 +113,26 @@ class SiteUiTest < Minitest::Test
     refute state.fetch("horizontalOverflow"), "Research page overflows a mobile viewport"
   end
 
+  def test_contact_map_stacks_below_visit_details_on_mobile
+    browser.set_window(width: 375, height: 812)
+    navigate("/contact")
+
+    layout = browser.execute(<<~JS)
+      const details = document.querySelector(".contact-visit__details").getBoundingClientRect();
+      const map = document.querySelector(".contact-visit__map iframe").getBoundingClientRect();
+      return {
+        detailsBottom: details.bottom,
+        mapTop: map.top,
+        mapWidth: map.width,
+        horizontalOverflow: document.documentElement.scrollWidth >
+          document.documentElement.clientWidth + 1
+      };
+    JS
+    assert_operator layout.fetch("mapTop"), :>=, layout.fetch("detailsBottom")
+    assert_operator layout.fetch("mapWidth"), :>=, 250
+    refute layout.fetch("horizontalOverflow"), "Contact page overflows a mobile viewport"
+  end
+
   def test_publications_search_and_mobile_layout
     navigate("/publications")
     result = browser.execute(<<~JS)

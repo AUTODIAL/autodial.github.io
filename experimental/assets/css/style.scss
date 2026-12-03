@@ -540,6 +540,20 @@
 .research-more p { margin: 0; }
 @media (max-width: 680px) { .home-research__grid, .research-jump ul, .research-area__topics { grid-template-columns: 1fr; } }
 
+/* Contact details above a two-column visiting section. */
+.contact-intro { border-bottom: 1px solid var(--content-border); padding-bottom: 1.5rem; }
+.contact-intro h1 { margin: 0 0 .8rem; }
+.contact-intro p { max-width: 52rem; }
+.contact-intro__email { font-size: 1.15rem; font-weight: 700; margin-bottom: 0; overflow-wrap: anywhere; }
+.contact-visit { align-items: start; display: grid; gap: 1.5rem; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 2rem; }
+.contact-visit__details, .contact-visit__map { min-width: 0; }
+.contact-visit__details h2 { margin-top: 0; }
+.contact-visit__label { font-weight: 700; margin-bottom: .35rem; }
+.contact-visit address { background: #f7f8f8; border-left: 3px solid var(--content-accent); font-style: normal; line-height: 1.55; padding: .8rem 1rem; }
+.contact-visit__map iframe { border: 0; display: block; height: 380px; max-width: 100%; width: 100%; }
+.contact-visit__map p { font-size: .9rem; line-height: 1.5; margin: .6rem 0 0; }
+@media (max-width: 900px) { .contact-visit { grid-template-columns: 1fr; } }
+
 /* Curated Software page in the existing Slate layout. */
 .software-intro { margin-bottom: 2rem; }
 .software-intro h1 { margin-bottom: .6rem; }
