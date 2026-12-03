@@ -41,6 +41,29 @@
     "image": null
   },
   {
+    "id": "publication-274a4f97044e",
+    "title": "Active learning for the accelerated discovery of complex concentrated NiCoCr alloys in additive manufacturing",
+    "authors": [
+      "Ajay Talbot",
+      "Soumya S. Dash",
+      "Jialu Li",
+      "Changjun Cheng",
+      "Madhi Ramesh",
+      "Xiao Shang",
+      "Jiahui Zhang",
+      "Cristian Victor Cojocaru",
+      "Jason R. Hattrick-Simpers",
+      "Yu Zou"
+    ],
+    "venue": "npj Advanced Manufacturing",
+    "year": 2026,
+    "type": "journal",
+    "doi": "10.1038/s44334-026-00098-5",
+    "doi_url": "https://doi.org/10.1038/s44334-026-00098-5",
+    "links": [],
+    "image": null
+  },
+  {
     "id": "publication-1b9ad16a908c",
     "title": "Assessment of different loss functions for fitting equivalent circuit models to electrochemical impedance spectroscopy data",
     "authors": [
@@ -85,6 +108,48 @@
     "image": null
   },
   {
+    "id": "publication-4538b5822bb4",
+    "title": "Developing and validating a high-throughput robotic system for the accelerated development of porous membranes",
+    "authors": [
+      "Hongchen Wang",
+      "Sima Zeinali Danalou",
+      "Jiahao Zhu",
+      "Kenneth Sulimro",
+      "Chaewon Lim",
+      "Smita Basak",
+      "Aimée Tai",
+      "Usan Siriwardana",
+      "Jason R. Hattrick-Simpers",
+      "Jay R. Werber"
+    ],
+    "venue": "Journal of Membrane Science",
+    "year": 2026,
+    "type": "journal",
+    "doi": "10.1016/j.memsci.2025.124804",
+    "doi_url": "https://doi.org/10.1016/j.memsci.2025.124804",
+    "links": [],
+    "image": null
+  },
+  {
+    "id": "publication-13f49ba3482a",
+    "title": "Digital generation of the 3-D pore architecture of isotropic membranes using 2-D cross-sectional scanning electron microscopy images",
+    "authors": [
+      "Sima Zeinali Danalou",
+      "Hooman Chamani",
+      "Arash Rabbani",
+      "Patrick C. Lee",
+      "Jason R. Hattrick-Simpers",
+      "Jay R. Werber"
+    ],
+    "venue": "Journal of Membrane Science",
+    "year": 2026,
+    "type": "journal",
+    "doi": "10.1016/j.memsci.2026.125435",
+    "doi_url": "https://doi.org/10.1016/j.memsci.2026.125435",
+    "links": [],
+    "image": null
+  },
+  {
     "id": "publication-3af8d44962ef",
     "title": "Diversity-Aware Active Learning Builds Materials Datasets for Current and Future Objectives",
     "authors": [
@@ -103,6 +168,28 @@
     "type": "preprint",
     "doi": "10.48550/arxiv.2605.05104",
     "doi_url": "https://doi.org/10.48550/arxiv.2605.05104",
+    "links": [],
+    "image": null
+  },
+  {
+    "id": "publication-b14920392f92",
+    "title": "Entropy-Enabled Stabilization and Activity Enhancement of Ruthenium Oxides for Acidic Oxygen Evolution",
+    "authors": [
+      "Xue Yao",
+      "Linke Huang",
+      "Yutong Liu",
+      "Robert Black",
+      "Alex Whittingham",
+      "Zahra Teimouri",
+      "Drew Christopher Higgins",
+      "Jason R. Hattrick-Simpers",
+      "Chandra Veer Singh"
+    ],
+    "venue": "Journal of the American Chemical Society",
+    "year": 2026,
+    "type": "journal",
+    "doi": "10.1021/jacs.6c07890",
+    "doi_url": "https://doi.org/10.1021/jacs.6c07890",
     "links": [],
     "image": null
   },
@@ -155,6 +242,30 @@
     "image": null
   },
   {
+    "id": "publication-014c2a0103a3",
+    "title": "Increased Support Layer Hydraulic Resistance Partially Explains Permeability Loss in High-Pressure Reverse Osmosis",
+    "authors": [
+      "Sima Zeinali Danalou",
+      "Hongchen Wang",
+      "Niher R. Sarker",
+      "Nan Zhang",
+      "Jordan Fidelino",
+      "Jiahao Zhu",
+      "Fiona Chang",
+      "Gawtham Senthilvelan",
+      "Patrick C. Lee",
+      "Jason Hattrick-Simpers",
+      "Jay R. Werber"
+    ],
+    "venue": "Environmental Science & Technology",
+    "year": 2026,
+    "type": "journal",
+    "doi": "10.1021/acs.est.6c02708",
+    "doi_url": "https://doi.org/10.1021/acs.est.6c02708",
+    "links": [],
+    "image": null
+  },
+  {
     "id": "publication-abe94abf1a00",
     "title": "Materials Acceleration Platform for Electrochemistry: a Platform for Autonomous Electrochemistry",
     "authors": [
@@ -176,6 +287,51 @@
     "type": "journal",
     "doi": "10.1038/s41529-026-00822-8",
     "doi_url": "https://doi.org/10.1038/s41529-026-00822-8",
+    "links": [],
+    "image": null
+  },
+  {
+    "id": "publication-069a9e2a3241",
+    "title": "Stable acidic oxygen-evolving catalyst discovery through mixed accelerations",
+    "authors": [
+      "Yang Bai",
+      "Kangming Li",
+      "Ning Han",
+      "Jiheon Kim",
+      "Runze Zhang",
+      "Suhas Mahesh",
+      "Ali Shayesteh Zeraati",
+      "Brandon R. Sutherland",
+      "Kelvin Chow",
+      "Yongxiang Liang",
+      "Sjoerd Hoogland",
+      "Jianan Erick Huang",
+      "David A. Sinton",
+      "Edward Hartley Sargent",
+      "Jason R. Hattrick-Simpers"
+    ],
+    "venue": "Nature Catalysis",
+    "year": 2026,
+    "type": "journal",
+    "doi": "10.1038/s41929-025-01463-x",
+    "doi_url": "https://doi.org/10.1038/s41929-025-01463-x",
+    "links": [],
+    "image": null
+  },
+  {
+    "id": "publication-4ce4a2e4076b",
+    "title": "Synthetic Micrograph Generation: A Discrete Approach to Enforce Morphological Consistency using Masked Generative Image Transformer",
+    "authors": [
+      "Kevin Zhang",
+      "Robert McLeod",
+      "Jane Howe",
+      "Jason Hattrick-Simpers"
+    ],
+    "venue": "Microscopy and Microanalysis, Supplement 1 (conference abstract)",
+    "year": 2026,
+    "type": "other",
+    "doi": "10.1093/mam/ozag053.1004",
+    "doi_url": "https://doi.org/10.1093/mam/ozag053.1004",
     "links": [],
     "image": null
   },
@@ -215,6 +371,90 @@
     "type": "journal",
     "doi": "10.1038/s41524-026-02368-4",
     "doi_url": "https://doi.org/10.1038/s41524-026-02368-4",
+    "links": [],
+    "image": null
+  },
+  {
+    "id": "publication-34b05697fe0d",
+    "title": "Accelerated discovery of CO2-to-C3-hydrocarbon electrocatalysts with human-in-the-loop",
+    "authors": [
+      "Jiheon Kim",
+      "Suhas Mahesh",
+      "Hyeon Seok Lee",
+      "Roham Dorakhan",
+      "Yang Bai",
+      "Muhammad Imran",
+      "Kangming Li",
+      "Yutong Liu",
+      "Dongha Kim",
+      "Sungjin Park",
+      "Ali Shayesteh Zeraati",
+      "Hyun Sik Moon",
+      "Xiaodong Li",
+      "Fatemeh Arabyarmohammadi",
+      "Jehad Abed",
+      "Brook Wander",
+      "Chengqian Wu",
+      "Shijie Liu",
+      "Yurou Celine Xiao",
+      "Rui Kai Miao",
+      "Sjoerd Hoogland",
+      "Jason R. Hattrick-Simpers",
+      "Edward Hartley Sargent",
+      "David A. Sinton"
+    ],
+    "venue": "Joule",
+    "year": 2025,
+    "type": "journal",
+    "doi": "10.1016/j.joule.2025.102213",
+    "doi_url": "https://doi.org/10.1016/j.joule.2025.102213",
+    "links": [],
+    "image": null
+  },
+  {
+    "id": "publication-fb0a9625d6a6",
+    "title": "Accurate and efficient predictions of keyhole dynamics in laser materials processing using machine learning-aided simulations",
+    "authors": [
+      "Jiahui Zhang",
+      "Runbo Jiang",
+      "Kangming Li",
+      "Pengyu Chen",
+      "Shengbo Bi",
+      "Xiao Shang",
+      "Zhiying Liu",
+      "Jason R. Hattrick-Simpers",
+      "Brian J. Simonds",
+      "Qianglong Wei",
+      "Hongze Wang",
+      "Tao Sun",
+      "Anthony D. Rollett",
+      "Yu Zou"
+    ],
+    "venue": "International Journal of Heat and Mass Transfer",
+    "year": 2025,
+    "type": "journal",
+    "doi": "10.1016/j.ijheatmasstransfer.2025.127279",
+    "doi_url": "https://doi.org/10.1016/j.ijheatmasstransfer.2025.127279",
+    "links": [],
+    "image": null
+  },
+  {
+    "id": "publication-8934d007952c",
+    "title": "AMPERE-2: an open-hardware, robotic platform for automated electrodeposition and electrochemical validation",
+    "authors": [
+      "Nis Fisker‐Bødker",
+      "Daniel Persaud",
+      "Yang Bai",
+      "Mark Kozdras",
+      "Tejs Vegge",
+      "Jason R. Hattrick-Simpers",
+      "Jin Hyun Chang"
+    ],
+    "venue": "Digital Discovery",
+    "year": 2025,
+    "type": "journal",
+    "doi": "10.1039/d5dd00180c",
+    "doi_url": "https://doi.org/10.1039/d5dd00180c",
     "links": [],
     "image": null
   },
@@ -276,6 +516,25 @@
     "type": "journal",
     "doi": "10.1039/d5dd00090d",
     "doi_url": "https://doi.org/10.1039/d5dd00090d",
+    "links": [],
+    "image": null
+  },
+  {
+    "id": "publication-522c54d080b5",
+    "title": "Human-AI synergy in adaptive active learning for continuous lithium carbonate crystallization optimization",
+    "authors": [
+      "S. Shayan Mousavi Masouleh",
+      "Corey A. Sanz",
+      "Ryan P. Jansonius",
+      "Cara Cronin",
+      "Jason E. Hein",
+      "Jason R. Hattrick-Simpers"
+    ],
+    "venue": "Digital Discovery",
+    "year": 2025,
+    "type": "journal",
+    "doi": "10.1039/d5dd00285k",
+    "doi_url": "https://doi.org/10.1039/d5dd00285k",
     "links": [],
     "image": null
   },
@@ -355,6 +614,26 @@
     "image": null
   },
   {
+    "id": "publication-ba3d970280a3",
+    "title": "Artificial intelligence-enabled optimization of battery-grade lithium carbonate production",
+    "authors": [
+      "S. Shayan Mousavi Masouleh",
+      "Corey A. Sanz",
+      "Ryan P. Jansonius",
+      "Samuel Shi",
+      "Maria J. Gendron Romero",
+      "Jason E. Hein",
+      "Jason R. Hattrick-Simpers"
+    ],
+    "venue": "Digital Discovery",
+    "year": 2024,
+    "type": "journal",
+    "doi": "10.1039/d4dd00159a",
+    "doi_url": "https://doi.org/10.1039/d4dd00159a",
+    "links": [],
+    "image": null
+  },
+  {
     "id": "publication-f79051a4fa39",
     "title": "Bayesian assessment of commonly used equivalent circuit models for corrosion analysis in electrochemical impedance spectroscopy",
     "authors": [
@@ -376,6 +655,24 @@
     "image": null
   },
   {
+    "id": "publication-2a5aad984e08",
+    "title": "Efficient first principles based modeling via machine learning: from simple representations to high entropy materials",
+    "authors": [
+      "Kangming Li",
+      "Kamal Kumar Choudhary",
+      "Brian DeCost",
+      "Michael Greenwood",
+      "Jason R. Hattrick-Simpers"
+    ],
+    "venue": "Journal of Materials Chemistry A",
+    "year": 2024,
+    "type": "journal",
+    "doi": "10.1039/d4ta00982g",
+    "doi_url": "https://doi.org/10.1039/d4ta00982g",
+    "links": [],
+    "image": null
+  },
+  {
     "id": "publication-9d02369cf2e3",
     "title": "Reproducibility in materials informatics: lessons from ‘A general-purpose machine learning framework for predicting properties of inorganic materials’",
     "authors": [
@@ -388,6 +685,26 @@
     "type": "journal",
     "doi": "10.1039/d3dd00199g",
     "doi_url": "https://doi.org/10.1039/d3dd00199g",
+    "links": [],
+    "image": null
+  },
+  {
+    "id": "publication-31041307e0b3",
+    "title": "A call for caution in the era of AI-accelerated materials science",
+    "authors": [
+      "Kangming Li",
+      "Edward Kim",
+      "Yao Fehlis",
+      "Daniel Persaud",
+      "Brian DeCost",
+      "Michael Greenwood",
+      "Jason R. Hattrick-Simpers"
+    ],
+    "venue": "Matter",
+    "year": 2023,
+    "type": "journal",
+    "doi": "10.1016/j.matt.2023.10.027",
+    "doi_url": "https://doi.org/10.1016/j.matt.2023.10.027",
     "links": [],
     "image": null
   },
@@ -406,6 +723,26 @@
     "type": "journal",
     "doi": "10.1038/s41524-023-01012-9",
     "doi_url": "https://doi.org/10.1038/s41524-023-01012-9",
+    "links": [],
+    "image": null
+  },
+  {
+    "id": "publication-27227ecaa440",
+    "title": "Data-science-based reconstruction of 3-D membrane pore structure using a single 2-D micrograph",
+    "authors": [
+      "Hooman Chamani",
+      "Arash Rabbani",
+      "Kaitlyn P. Russell",
+      "Andrew L. Zydney",
+      "Enrique Daniel Gomez",
+      "Jason R. Hattrick-Simpers",
+      "Jay R. Werber"
+    ],
+    "venue": "Journal of Membrane Science",
+    "year": 2023,
+    "type": "journal",
+    "doi": "10.1016/j.memsci.2023.121673",
+    "doi_url": "https://doi.org/10.1016/j.memsci.2023.121673",
     "links": [],
     "image": null
   },
@@ -446,6 +783,24 @@
     "type": "journal",
     "doi": "10.1038/s41467-023-42992-y",
     "doi_url": "https://doi.org/10.1038/s41467-023-42992-y",
+    "links": [],
+    "image": null
+  },
+  {
+    "id": "publication-d6b9f6e799d4",
+    "title": "Aggressively optimizing validation statistics can degrade interpretability of data-driven materials models",
+    "authors": [
+      "Katherine Lei",
+      "Howie Joress",
+      "Nils E. Persson",
+      "Jason R. Hattrick-Simpers",
+      "Brian DeCost"
+    ],
+    "venue": "The Journal of Chemical Physics",
+    "year": 2021,
+    "type": "journal",
+    "doi": "10.1063/5.0050885",
+    "doi_url": "https://doi.org/10.1063/5.0050885",
     "links": [],
     "image": null
   }

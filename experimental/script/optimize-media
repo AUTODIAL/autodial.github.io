@@ -26,11 +26,13 @@ output_root="$staging_dir/assets/images"
 publish_manifest="$staging_dir/publish-manifest"
 destination_manifest="$staging_dir/destination-manifest"
 portrait_stems="$staging_dir/portrait-stems"
+research_stems="$staging_dir/research-stems"
 
-mkdir -p "$output_root/people" "$output_root/lab"
+mkdir -p "$output_root/people" "$output_root/lab" "$output_root/research"
 : > "$publish_manifest"
 : > "$destination_manifest"
 : > "$portrait_stems"
+: > "$research_stems"
 
 record_image() {
   staged_path=$1
@@ -154,6 +156,46 @@ for lab_source in \
   record_image \
     "$output_root/lab/${lab_image}-960.webp" \
     "assets/images/lab/${lab_image}-960.webp"
+done
+
+# Research figures retain their full composition and aspect ratio. Generate a
+# page-width version and, where the source permits, a sharper 2x version.
+for source_image in _media_sources/images/research/*; do
+  [ -f "$source_image" ] || continue
+
+  image_name=$(basename "$source_image")
+  image_stem=${image_name%.*}
+  if grep -Fqx "$image_stem" "$research_stems"; then
+    echo "Multiple research figures use the same filename stem: $image_stem" >&2
+    exit 1
+  fi
+  printf '%s\n' "$image_stem" >> "$research_stems"
+  source_width=$(identify -format '%w' "$source_image")
+  previous_width=0
+
+  for requested_width in 800 1600; do
+    output_width=$requested_width
+    if [ "$output_width" -gt "$source_width" ]; then
+      output_width=$source_width
+    fi
+    [ "$output_width" -ne "$previous_width" ] || continue
+
+    staged_path="$output_root/research/${image_stem}-${output_width}.webp"
+    destination_path="assets/images/research/${image_stem}-${output_width}.webp"
+
+    convert "$source_image" \
+      -auto-orient -strip -resize "${output_width}x>" \
+      -quality 82 -define webp:method=6 \
+      "$staged_path"
+    record_image "$staged_path" "$destination_path"
+
+    actual_width=$(identify -format '%w' "$staged_path")
+    if [ "$actual_width" -ne "$output_width" ]; then
+      echo "Unexpected width for $destination_path: $actual_width" >&2
+      exit 1
+    fi
+    previous_width=$output_width
+  done
 done
 
 poster_source="$staging_dir/corrosion-map-poster-source.png"

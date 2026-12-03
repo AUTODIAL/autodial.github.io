@@ -96,7 +96,10 @@ would still be public and discoverable. Its pages request `noindex`, which is
 not access control.
 
 Most draft page content is stored in Markdown files in `experimental/`.
-Laboratory content is in `sdls.md`, and homepage content is in `index.md`.
+Laboratory content is in `sdls.md`, the research page is in `research.md`,
+and the homepage overview is in `index.md`. Keep the four homepage card links
+aligned with the section IDs in `research.md`. Research figures have source
+credits in their captions.
 Group-member records are maintained in `_data/members.yml`; reusable templates
 under `_includes/` generate their cards and biography dialogs.
 
@@ -127,7 +130,8 @@ _media_sources/
 │   ├── branding/
 │   ├── home/
 │   ├── lab/
-│   └── people/
+│   ├── people/
+│   └── research/
 ├── videos/
 └── archive/        # Historical media not currently published
 ```
@@ -142,6 +146,9 @@ make experimental-optimize-media
 The generated files are written to `assets/images/`. Commit both the source and
 generated files. The optimizer validates all outputs and publishes them
 atomically, so it is safe to run while `make serve` is active.
+Research figures produce WebP images at up to 800px and 1600px wide without
+upscaling a smaller source. After changing a research image, update its caption,
+alternative text, and responsive image paths in `research.md` as needed.
 
 Portrait filenames must have unique stems. For example,
 `_media_sources/images/people/Jane_Doe.jpg` produces:

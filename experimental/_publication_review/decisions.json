@@ -205,6 +205,145 @@
         ],
         "landing_page_url": "https://www.sciencedirect.com/science/article/pii/S2352940726000934"
       }
+    },
+    "doi:10.1038/s41929-025-01463-x": {
+      "status": "approved",
+      "type": "journal",
+      "reviewer": "Website maintainer request; Codex source review",
+      "note": "Website maintainer requested inclusion. Nature Catalysis publisher record confirms title, author list including Kangming Li, Runze Zhang, Suhas Mahesh, and Jason Hattrick-Simpers, 2026 journal citation, and DOI: https://www.nature.com/articles/s41929-025-01463-x",
+      "reviewed_on": "2026-12-02"
+    },
+    "doi:10.1039/d5dd00285k": {
+      "status": "approved",
+      "type": "journal",
+      "reviewer": "Website maintainer request; Codex source review",
+      "note": "Website maintainer requested inclusion. RSC publisher lists Jason Hattrick-Simpers as last and corresponding author and confirms the 2025 Digital Discovery citation and DOI: https://pubs.rsc.org/en/content/articlelanding/2025/dd/d5dd00285k",
+      "reviewed_on": "2026-12-02"
+    },
+    "doi:10.1039/d4ta00982g": {
+      "status": "approved",
+      "type": "journal",
+      "reviewer": "Website maintainer request; Codex source review",
+      "note": "Website maintainer requested inclusion. RSC publisher lists Kangming Li and Jason Hattrick-Simpers as corresponding authors, with Jason last, and confirms the 2024 Journal of Materials Chemistry A citation and DOI: https://pubs.rsc.org/en/content/articlelanding/2024/ta/d4ta00982g",
+      "reviewed_on": "2026-12-02"
+    },
+    "doi:10.1039/d4dd00159a": {
+      "status": "approved",
+      "type": "journal",
+      "reviewer": "Website maintainer request; Codex source review",
+      "note": "Website maintainer requested inclusion. RSC publisher lists Jason Hattrick-Simpers as last and corresponding author and confirms the 2024 Digital Discovery citation and DOI: https://pubs.rsc.org/en/content/articlelanding/2024/dd/d4dd00159a",
+      "reviewed_on": "2026-12-02"
+    },
+    "doi:10.1016/j.matt.2023.10.027": {
+      "status": "approved",
+      "type": "journal",
+      "reviewer": "Website maintainer request; Codex source review",
+      "note": "Website maintainer requested inclusion and specified this DOI. The NIST-hosted author manuscript lists Jason Hattrick-Simpers last and as corresponding author; publisher DOI and 2023 Matter citation: https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=956736 ; https://doi.org/10.1016/j.matt.2023.10.027",
+      "reviewed_on": "2026-12-02"
+    },
+    "doi:10.1016/j.memsci.2023.121673": {
+      "status": "approved",
+      "type": "journal",
+      "reviewer": "Website maintainer request; Codex source review",
+      "note": "Website maintainer requested inclusion of this Hooman Chamani and Jason Hattrick-Simpers paper. Penn State publication record confirms title, authors, 2023 Journal of Membrane Science citation, and DOI: https://pure.psu.edu/en/publications/data-science-based-reconstruction-of-3-d-membrane-pore-structure-/",
+      "reviewed_on": "2026-12-02"
+    },
+    "doi:10.1016/j.memsci.2026.125435": {
+      "status": "approved",
+      "type": "journal",
+      "reviewer": "Website maintainer request; Codex source review",
+      "note": "Website maintainer requested inclusion of this Hooman Chamani and Jason Hattrick-Simpers paper. Publisher record confirms title, authors, 2026 Journal of Membrane Science citation, and DOI: https://www.sciencedirect.com/science/article/pii/S0376738826003157",
+      "reviewed_on": "2026-12-02"
+    },
+    "doi:10.1016/j.joule.2025.102213": {
+      "status": "approved",
+      "type": "journal",
+      "reviewer": "Website maintainer request; Codex source review",
+      "note": "Website maintainer requested inclusion of the supplied Joule article. Publisher manuscript identifies Suhas Mahesh and Jason Hattrick-Simpers as coauthors, with Jason supervising and Suhas contributing data aggregation and machine learning; DOI: https://light.utoronto.ca/wp-content/uploads/2025/12/1-s2.0-S2542435125003940-main.pdf",
+      "reviewed_on": "2026-12-02"
+    },
+    "doi:10.1021/acs.est.6c02708": {
+      "status": "approved",
+      "type": "journal",
+      "reviewer": "Website maintainer request; Codex source review",
+      "note": "Website maintainer requested inclusion of this Hongchen Wang and Jason Hattrick-Simpers paper. ACS publisher record confirms title, authors, 2026 Environmental Science and Technology citation, and DOI: https://pubs.acs.org/doi/10.1021/acs.est.6c02708",
+      "reviewed_on": "2026-12-02",
+      "overrides": {
+        "authors": [
+          "Sima Zeinali Danalou",
+          "Hongchen Wang",
+          "Niher R. Sarker",
+          "Nan Zhang",
+          "Jordan Fidelino",
+          "Jiahao Zhu",
+          "Fiona Chang",
+          "Gawtham Senthilvelan",
+          "Patrick C. Lee",
+          "Jason Hattrick-Simpers",
+          "Jay R. Werber"
+        ]
+      }
+    },
+    "doi:10.1093/mam/ozag053.1004": {
+      "status": "approved",
+      "type": "other",
+      "reviewer": "Website maintainer request; Codex source review",
+      "note": "Website maintainer requested inclusion of this Kevin Zhang and Jason Hattrick-Simpers item. Oxford publisher page identifies it as a 2026 Microscopy and Microanalysis Supplement 1 conference-proceedings abstract, so it is classified as other rather than a full journal article: https://academic.oup.com/mam/article/doi/10.1093/mam/ozag053.1004/8742661",
+      "reviewed_on": "2026-12-02",
+      "overrides": {
+        "venue": "Microscopy and Microanalysis, Supplement 1 (conference abstract)",
+        "authors": [
+          "Kevin Zhang",
+          "Robert McLeod",
+          "Jane Howe",
+          "Jason Hattrick-Simpers"
+        ]
+      }
+    },
+    "doi:10.1021/jacs.6c07890": {
+      "status": "approved",
+      "type": "journal",
+      "reviewer": "Website maintainer request; Codex source review",
+      "note": "Website maintainer requested inclusion of this Yutong Liu and Jason Hattrick-Simpers paper. ACS publisher record confirms title, authors, 2026 Journal of the American Chemical Society citation, and DOI: https://pubs.acs.org/doi/10.1021/jacs.6c07890",
+      "reviewed_on": "2026-12-02"
+    },
+    "doi:10.1038/s44334-026-00098-5": {
+      "status": "approved",
+      "type": "journal",
+      "reviewer": "Website maintainer request; Codex source review",
+      "note": "Website maintainer requested inclusion of this Changjun Cheng and Jason Hattrick-Simpers collaboration. Nature publisher record confirms title, authors, 2026 npj Advanced Manufacturing article, and DOI: https://www.nature.com/articles/s44334-026-00098-5",
+      "reviewed_on": "2026-12-02"
+    },
+    "doi:10.1063/5.0050885": {
+      "status": "approved",
+      "type": "journal",
+      "reviewer": "Website maintainer request; Codex source review",
+      "note": "Website maintainer identified Katherine Lei paper for inclusion. AIP publisher record and PubMed confirm Katherine Lei and Jason Hattrick-Simpers as coauthors, the 2021 Journal of Chemical Physics citation, and DOI: https://doi.org/10.1063/5.0050885 ; https://pubmed.ncbi.nlm.nih.gov/34364331/",
+      "reviewed_on": "2026-12-02"
+    },
+    "doi:10.1016/j.memsci.2025.124804": {
+      "status": "approved",
+      "type": "journal",
+      "reviewer": "Website maintainer request; Codex source review",
+      "note": "Website maintainer requested inclusion. Elsevier publisher record confirms Hongchen Wang and Jason Hattrick-Simpers as coauthors, the Journal of Membrane Science January 2026 issue, and DOI: https://www.sciencedirect.com/science/article/pii/S0376738825011172",
+      "reviewed_on": "2026-12-02",
+      "overrides": {
+        "year": 2026
+      }
+    },
+    "doi:10.1039/d5dd00180c": {
+      "status": "approved",
+      "type": "journal",
+      "reviewer": "Website maintainer request; Codex source review",
+      "note": "Website maintainer requested inclusion of this collaboration. RSC publisher record confirms Daniel Persaud and Jason Hattrick-Simpers as University of Toronto coauthors, Digital Discovery 2025, and DOI: https://pubs.rsc.org/en/content/articlelanding/2025/dd/d5dd00180c",
+      "reviewed_on": "2026-12-02"
+    },
+    "doi:10.1016/j.ijheatmasstransfer.2025.127279": {
+      "status": "approved",
+      "type": "journal",
+      "reviewer": "Website maintainer request; Codex source review",
+      "note": "Website maintainer requested inclusion of this collaboration. Elsevier publisher record and NIST-hosted manuscript confirm Kangming Li and Jason Hattrick-Simpers as coauthors, International Journal of Heat and Mass Transfer 2025, and DOI: https://www.sciencedirect.com/science/article/pii/S0017931025006180 ; https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=956947",
+      "reviewed_on": "2026-12-02"
     }
   }
 }

@@ -620,7 +620,9 @@
         "Jason Hattrick-Simpers"
       ],
       "metadata_warnings": [],
-      "crossref_status": "not_checked"
+      "crossref_status": "verified",
+      "crossref_checked_on": "2026-12-02",
+      "version_relations": []
     },
     {
       "id": "doi:10.1016/j.ijhydene.2010.02.101",
@@ -853,7 +855,9 @@
         "Jason Hattrick-Simpers"
       ],
       "metadata_warnings": [],
-      "crossref_status": "not_checked"
+      "crossref_status": "verified",
+      "crossref_checked_on": "2026-12-02",
+      "version_relations": []
     },
     {
       "id": "doi:10.1016/j.matdes.2025.115211",
@@ -1035,7 +1039,9 @@
         "Jason Hattrick-Simpers"
       ],
       "metadata_warnings": [],
-      "crossref_status": "not_checked"
+      "crossref_status": "verified",
+      "crossref_checked_on": "2026-12-02",
+      "version_relations": []
     },
     {
       "id": "doi:10.1016/j.matt.2024.05.004",
@@ -1119,7 +1125,9 @@
         "Jason Hattrick-Simpers"
       ],
       "metadata_warnings": [],
-      "crossref_status": "not_checked"
+      "crossref_status": "verified",
+      "crossref_checked_on": "2026-12-02",
+      "version_relations": []
     },
     {
       "id": "doi:10.1016/j.memsci.2025.124804",
@@ -1148,8 +1156,12 @@
       "discovered_from": [
         "Jason Hattrick-Simpers"
       ],
-      "metadata_warnings": [],
-      "crossref_status": "not_checked"
+      "metadata_warnings": [
+        "Crossref publication year differs from OpenAlex year"
+      ],
+      "crossref_status": "verified",
+      "crossref_checked_on": "2026-12-02",
+      "version_relations": []
     },
     {
       "id": "doi:10.1016/j.memsci.2026.125435",
@@ -1175,7 +1187,9 @@
         "Jason Hattrick-Simpers"
       ],
       "metadata_warnings": [],
-      "crossref_status": "not_checked"
+      "crossref_status": "verified",
+      "crossref_checked_on": "2026-12-02",
+      "version_relations": []
     },
     {
       "id": "doi:10.1016/j.memsci.2026.125593",
@@ -1392,7 +1406,9 @@
         "Jason Hattrick-Simpers"
       ],
       "metadata_warnings": [],
-      "crossref_status": "not_checked"
+      "crossref_status": "verified",
+      "crossref_checked_on": "2026-12-02",
+      "version_relations": []
     },
     {
       "id": "doi:10.1021/acs.iecr.5b04196",
@@ -1813,7 +1829,9 @@
         "Jason Hattrick-Simpers"
       ],
       "metadata_warnings": [],
-      "crossref_status": "not_checked"
+      "crossref_status": "verified",
+      "crossref_checked_on": "2026-12-02",
+      "version_relations": []
     },
     {
       "id": "doi:10.1038/ncomms1529",
@@ -2223,7 +2241,9 @@
         "Jason Hattrick-Simpers"
       ],
       "metadata_warnings": [],
-      "crossref_status": "not_checked"
+      "crossref_status": "verified",
+      "crossref_checked_on": "2026-12-02",
+      "version_relations": []
     },
     {
       "id": "doi:10.1038/s43246-022-00283-x",
@@ -2611,7 +2631,9 @@
         "Jason Hattrick-Simpers"
       ],
       "metadata_warnings": [],
-      "crossref_status": "not_checked"
+      "crossref_status": "verified",
+      "crossref_checked_on": "2026-12-02",
+      "version_relations": []
     },
     {
       "id": "doi:10.1039/d4dd00203b",
@@ -2664,7 +2686,9 @@
         "Jason Hattrick-Simpers"
       ],
       "metadata_warnings": [],
-      "crossref_status": "not_checked"
+      "crossref_status": "verified",
+      "crossref_checked_on": "2026-12-02",
+      "version_relations": []
     },
     {
       "id": "doi:10.1039/d5dd00090d",
@@ -2771,7 +2795,9 @@
         "Jason Hattrick-Simpers"
       ],
       "metadata_warnings": [],
-      "crossref_status": "not_checked"
+      "crossref_status": "verified",
+      "crossref_checked_on": "2026-12-02",
+      "version_relations": []
     },
     {
       "id": "doi:10.1039/d6dd00063k",
@@ -3391,7 +3417,9 @@
         "Jason Hattrick-Simpers"
       ],
       "metadata_warnings": [],
-      "crossref_status": "not_checked"
+      "crossref_status": "verified",
+      "crossref_checked_on": "2026-12-02",
+      "version_relations": []
     },
     {
       "id": "doi:10.1063/5.0068207",
@@ -3713,7 +3741,9 @@
         "Jason Hattrick-Simpers"
       ],
       "metadata_warnings": [],
-      "crossref_status": "not_checked"
+      "crossref_status": "verified",
+      "crossref_checked_on": "2026-12-02",
+      "version_relations": []
     },
     {
       "id": "doi:10.1109/ted.2008.2003091",

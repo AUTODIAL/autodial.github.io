@@ -16,6 +16,11 @@ class RenderedSiteTest < Minitest::Test
       title: "News & Updates",
       description: "News, research updates, publications, and group activities from AutoDIAL."
     },
+    "research.html" => {
+      title: "Research",
+      description: "Explore AutoDIAL research in AI for materials discovery, autonomous experimentation, electrochemistry, " \
+                   "and trustworthy scientific AI."
+    },
     "publications.html" => {
       title: "Publications",
       description: "Reviewed research publications from the AutoDIAL group."
@@ -45,6 +50,7 @@ class RenderedSiteTest < Minitest::Test
   EXPECTED_NAVIGATION = {
     "Home" => "/",
     "News" => "/news",
+    "Research" => "/research",
     "Self Driving Labs" => "/sdls",
     "Publications" => "/publications",
     "Software" => "/software",
@@ -103,7 +109,7 @@ class RenderedSiteTest < Minitest::Test
   def test_publication_news_links_to_approved_papers
     document = Nokogiri::HTML(File.read(File.join(SITE_ROOT, "news.html")))
     cards = document.css(".news-card--publication")
-    assert_equal 18, cards.length
+    assert_equal 22, cards.length
     cards.each do |card|
       doi = card["data-doi"]
       refute_nil doi
@@ -119,6 +125,21 @@ class RenderedSiteTest < Minitest::Test
     assert_equal "April 2026", cantor.at_css("time").text.strip
     assert_equal %w[Changjun Daniel], cantor.css(".news-card__congratulations a").map { |link| link.text.strip }
     assert_equal "/publications#publication-b2cde3e2e9f6", cantor.at_css('a[href^="/publications#publication-"]')["href"]
+
+    alumni_papers = {
+      "10.1039/d5dd00285k" => ["Shayan", "shayan-mousavi", "October 2025"],
+      "10.1039/d4ta00982g" => ["Kangming", "kangming-li", "April 2024"],
+      "10.1039/d4dd00159a" => ["Shayan", "shayan-mousavi", "October 2024"],
+      "10.1016/j.matt.2023.10.027" => ["Kangming", "kangming-li", "December 2023"]
+    }
+    alumni_papers.each do |doi, (name, member_id, month)|
+      card = document.at_css(%(.news-card[data-doi="#{doi}"]))
+      refute_nil card, "Missing news card for #{doi}"
+      assert_equal month, card.at_css("time").text.strip
+      member_link = card.at_css(".news-card__congratulations a")
+      assert_equal name, member_link.text.strip
+      assert_equal "/group_members##{member_id}", member_link["href"]
+    end
   end
 
   def test_software_catalog_preserves_autoeis_documentation
@@ -127,6 +148,26 @@ class RenderedSiteTest < Minitest::Test
     assert document.at_css('a[href="https://autodiallab.ca/AutoEIS/"]')
     assert document.at_css('img[src="/assets/images/software/autoeis.svg"]')
     assert document.at_css('img[src="/assets/images/software/autorec.svg"]')
+  end
+
+  def test_home_research_overview_reaches_illustrated_research_areas
+    home = parse("index.html")
+    research = parse("research.html")
+    sections = research.css("section.research-area")
+    cards = home.css(".home-research__card")
+
+    assert_equal 4, sections.length
+    assert_equal sections.map { |section| "/research##{section['id']}" }, cards.map { |card| card['href'] }
+    assert_equal "/research", home.at_css(".home-research__all a")&.[]("href")
+
+    sections.each do |section|
+      assert section.at_css("h2"), "#{section['id']} has no heading"
+      assert section.at_css(".research-area__topics li"), "#{section['id']} has no research directions"
+      figure = section.at_css("figure.research-area__figure")
+      assert figure&.at_css("img"), "#{section['id']} has no research figure"
+      assert figure.at_css('figcaption a[href^="https://doi.org/"]'), "#{section['id']} has no figure source"
+      assert figure.at_css('figcaption a[href^="/assets/images/research/"]'), "#{section['id']} has no larger figure link"
+    end
   end
 
   def test_interactive_controls_have_accessible_names_and_safe_new_tabs

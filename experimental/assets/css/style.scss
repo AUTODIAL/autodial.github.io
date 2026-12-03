@@ -506,6 +506,40 @@
 .home-news__item p { line-height: 1.5; margin: 0; }
 @media (max-width: 600px) { .home-news__item { gap: .35rem; grid-template-columns: 1fr; } }
 
+/* Research overview and the full research page. */
+.home-research { margin: 2.5rem 0; }
+.home-research__heading { margin-bottom: 1rem; }
+.home-research__heading h1 { font-size: 1.6rem; margin: 0 0 .4rem; }
+.home-research__heading p { margin: 0; }
+.home-research__grid { display: grid; gap: 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.home-research__card { background: #fff; border: 1px solid var(--content-border); border-top: 3px solid var(--content-accent); box-sizing: border-box; color: #373737 !important; display: flex; flex-direction: column; padding: 1.1rem; text-decoration: none !important; }
+.home-research__card:hover, .home-research__card:focus-visible { border-color: var(--content-accent); box-shadow: 0 2px 12px rgba(15, 121, 208, .12); }
+.home-research__card:focus-visible, .research-jump a:focus-visible { outline: 3px solid var(--content-accent); outline-offset: 3px; }
+.home-research__card h2 { color: var(--content-accent-text); font-size: 1.15rem; line-height: 1.3; margin: 0 0 .6rem; }
+.home-research__card p { line-height: 1.5; margin: 0; }
+.home-research__card span { color: var(--content-accent-text); font-weight: 700; margin-top: auto; padding-top: 1rem; }
+.home-research__all { font-weight: 700; margin: 1rem 0 0; text-align: right; }
+.research-intro { margin-bottom: 1.5rem; }
+.research-intro h1 { margin-bottom: .7rem; }
+.research-intro__lead { font-size: 1.2rem; line-height: 1.5; }
+.research-jump { background: #f7f8f8; border: 1px solid var(--content-border); padding: .8rem 1rem; }
+.research-jump ul { display: grid; gap: .25rem 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; margin: 0; padding: 0; }
+.research-jump li { margin: 0; }
+.research-jump a { display: block; font-weight: 700; line-height: 1.35; padding: .55rem 0; }
+.research-area { border-top: 1px solid var(--content-border); margin-top: 2.5rem; padding-top: 2rem; scroll-margin-top: 1rem; }
+.research-area h2 { line-height: 1.25; margin: 0 0 .9rem; }
+.research-area h3 { font-size: 1rem; margin: 1.3rem 0 .5rem; }
+.research-area__topics { display: grid; gap: .35rem 1.5rem; grid-template-columns: repeat(2, minmax(0, 1fr)); line-height: 1.4; margin: 0 0 1.3rem; padding-left: 1.3rem; }
+.research-area__topics li { padding-left: .1rem; }
+.research-area__platforms { margin-top: 1.3rem; }
+.research-area__figure { background: #f7f8f8; border: 1px solid var(--content-border); margin: 1.5rem 0 0; padding: 1rem; }
+.research-area__figure img { display: block; height: auto; margin: 0 auto; max-width: 100%; width: auto; }
+.research-area__figure figcaption { font-size: .9rem; line-height: 1.5; margin-top: .8rem; }
+.research-more { background: #f7f8f8; border-left: 3px solid var(--content-accent); margin-top: 2.5rem; padding: 1rem 1.2rem; }
+.research-more h2 { font-size: 1.2rem; margin: 0 0 .5rem; }
+.research-more p { margin: 0; }
+@media (max-width: 680px) { .home-research__grid, .research-jump ul, .research-area__topics { grid-template-columns: 1fr; } }
+
 /* Curated Software page in the existing Slate layout. */
 .software-intro { margin-bottom: 2rem; }
 .software-intro h1 { margin-bottom: .6rem; }

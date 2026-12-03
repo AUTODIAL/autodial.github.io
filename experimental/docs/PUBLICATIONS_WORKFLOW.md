@@ -291,11 +291,15 @@ listed separately. No image or research claim is inferred from a DOI record.
 The following source-checked papers remain pending because their editorial
 scope needs the maintainer's and PI's judgment:
 
+On 2026-12-02, the maintainer approved the porous membrane automation,
+AMPERE-2, and keyhole dynamics papers. The remaining papers discussed in that
+review were kept pending for a later decision.
+
 | Candidate ID | Review question |
 | --- | --- |
 | `doi:10.48550/arxiv.2611.19050` | New SPARC preprint: the arXiv record confirms the paper and PI coauthorship; decide whether this collaboration belongs in the AutoDIAL bibliography before approval. |
-| `doi:10.1039/d5dd00180c` | AMPERE-2 has a University of Toronto co-first author and PI contribution, but another group leads the paper. Include collaborative papers with documented lab contributions? |
-| `doi:10.1038/s44334-026-00098-5` | The 2026 alloy paper describes a PI collaboration with another Toronto group. Does it belong in the lab bibliography? |
+| `doi:10.20517/aiagent.2026.31` | Reproducibility in materials machine learning benchmarks: review the group's contribution to this collaboration. |
+| `doi:10.1038/s41524-024-01259-w` | JARVIS-Leaderboard: review the group's contribution to this large collaboration. |
 | `doi:10.1088/2632-2153/add3bb` | LLM4Mat-Bench has a Toronto coauthor but appears led elsewhere. Check contribution and preferred scope. |
 | `doi:10.1016/j.matt.2021.06.036` | Community perspective from the lab's starting period; decide whether perspectives/reviews belong here. |
 

@@ -11,6 +11,7 @@ class SiteUiTest < Minitest::Test
   PRIMARY_ROUTES = {
     "/" => "Home",
     "/news" => "News & Updates",
+    "/research" => "Research",
     "/publications" => "Publications",
     "/software" => "Software",
     "/sdls" => "Self Driving Labs",
@@ -91,6 +92,25 @@ class SiteUiTest < Minitest::Test
       JS
     end
     assert result, "Skip link did not move keyboard focus to the main content"
+  end
+
+  def test_home_research_card_opens_its_section_at_mobile_width
+    browser.set_window(width: 375, height: 812)
+    navigate("/")
+    browser.click('.home-research__card[href="/research#trustworthy-ai"]')
+
+    state = browser.wait_until do
+      browser.execute(<<~JS)
+        if (location.pathname !== "/research" || location.hash !== "#trustworthy-ai") return null;
+        return {
+          heading: document.querySelector("#trustworthy-ai h2")?.textContent.trim(),
+          horizontalOverflow: document.documentElement.scrollWidth >
+            document.documentElement.clientWidth + 1
+        };
+      JS
+    end
+    assert_equal "Trustworthy Scientific AI", state.fetch("heading")
+    refute state.fetch("horizontalOverflow"), "Research page overflows a mobile viewport"
   end
 
   def test_publications_search_and_mobile_layout
