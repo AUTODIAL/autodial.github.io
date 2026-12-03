@@ -171,7 +171,7 @@ class RenderedSiteTest < Minitest::Test
     cards = home.css(".home-research__card")
 
     assert_equal 4, sections.length
-    assert_equal sections.map { |section| "/research##{section['id']}" }, cards.map { |card| card['href'] }
+    assert_equal sections.map { |section| "/research##{section['id']}" }, cards.map { |card| card["href"] }
     assert_equal "/research", home.at_css(".home-research__all a")&.[]("href")
 
     sections.each do |section|
