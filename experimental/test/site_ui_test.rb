@@ -41,6 +41,7 @@ class SiteUiTest < Minitest::Test
       navigate(route)
       state = browser.execute(<<~JS)
         const main = document.querySelector("main#main_content");
+        const currentLink = document.querySelector('#sidebar a[aria-current="page"]');
         const eagerBrokenImages = Array.from(document.images).filter((image) =>
           image.loading !== "lazy" && (!image.complete || image.naturalWidth === 0)
         ).map((image) => image.currentSrc || image.src);
@@ -51,6 +52,8 @@ class SiteUiTest < Minitest::Test
           heading: main?.querySelector("h1")?.textContent.trim() || "",
           navigationLabels: Array.from(document.querySelectorAll("#sidebar a"))
             .map((link) => link.textContent.trim()),
+          currentHref: currentLink?.getAttribute("href"),
+          currentBackground: currentLink && getComputedStyle(currentLink).backgroundColor,
           eagerBrokenImages,
           horizontalOverflow: document.documentElement.scrollWidth >
             document.documentElement.clientWidth + 1
@@ -62,6 +65,8 @@ class SiteUiTest < Minitest::Test
       assert state.fetch("main"), "#{route} has no main landmark"
       refute_empty state.fetch("heading"), "#{route} has no understandable content heading"
       assert_includes state.fetch("navigationLabels"), "Group Members"
+      assert_equal route, state.fetch("currentHref"), "#{route} has the wrong current-page marker"
+      refute_equal "rgba(0, 0, 0, 0)", state.fetch("currentBackground"), "#{route} has no visible current-page highlight"
       assert_empty state.fetch("eagerBrokenImages"), "#{route} has broken eager images"
       refute state.fetch("horizontalOverflow"), "#{route} overflows the desktop viewport"
     end

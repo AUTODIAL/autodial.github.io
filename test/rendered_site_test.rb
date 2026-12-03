@@ -36,9 +36,9 @@ class RenderedSiteTest < Minitest::Test
   }.freeze
   EXPECTED_NAVIGATION = {
     "Home" => "/",
-    "News" => "/news",
     "Self Driving Labs" => "/sdls",
     "Group Members" => "/group_members",
+    "News" => "/news",
     "Openings" => "/openings",
     "Contact" => "/contact"
   }.freeze
@@ -83,11 +83,25 @@ class RenderedSiteTest < Minitest::Test
   def test_primary_navigation_is_complete_and_stable
     each_primary_page do |path, document, _expected|
       actual = document.css("nav#sidebar a").to_h { |link| [link.text.strip, link["href"]] }
+      assert_equal EXPECTED_NAVIGATION.keys, actual.keys.first(EXPECTED_NAVIGATION.length), "#{path} has the wrong navigation order"
 
       EXPECTED_NAVIGATION.each do |label, href|
         assert_equal href, actual[label], "#{path} has an incorrect #{label.inspect} navigation target"
       end
+
+      current = document.css("nav#sidebar a[aria-current]")
+      expected_href = path == "index.html" ? "/" : "/#{File.basename(path, '.html')}"
+      assert_equal [expected_href], current.map { |link| link["href"] }, "#{path} must mark only its own navigation link"
+      assert_equal "page", current.first["aria-current"]
     end
+  end
+
+  def test_news_article_marks_news_as_current_section
+    path = Dir.glob(File.join(SITE_ROOT, "news", "**", "index.html")).first
+    refute_nil path, "Expected a rendered news article"
+    current = Nokogiri::HTML(File.read(path)).css("nav#sidebar a[aria-current]")
+    assert_equal ["/news"], current.map { |link| link["href"] }
+    assert_equal "location", current.first["aria-current"]
   end
 
   def test_interactive_controls_have_accessible_names_and_safe_new_tabs
