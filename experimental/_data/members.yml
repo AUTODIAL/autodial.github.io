@@ -197,6 +197,15 @@ sections:
         bio: >-
           <p>Mohammad Taha is a graduate student focusing on materials science and autonomous laboratory systems.</p>
 
+      - id: junhyeong-lee
+        name: Junhyeong Lee
+        role: Ph.D. Student
+        photo: Junhyeong_Lee
+        bio: >-
+          <p>Junhyeong Lee is a Ph.D. student in Materials Science and Engineering at the University of Toronto. His research focuses on accelerating the discovery and optimization of polymer membranes by integrating robotic experimentation, artificial intelligence, and data-driven analysis.</p>
+          <p>He is developing automated workflows for membrane characterization. In particular, he is exploring multi-agent systems that leverage the reasoning capabilities of large language models (LLMs) to plan experiments, control robotic systems, analyze experimental results, and guide iterative optimization.</p>
+          <p>Ultimately, his goal is to establish a fully autonomous research framework that integrates physical robotic systems with agentic AI to enable closed-loop experimentation and optimization.</p>
+
   - id: automation-specialists
     title: Automation Specialists
     members:
