@@ -15,3 +15,5 @@ description: Explore open-source scientific software developed by the AutoDIAL r
     {% include software-card.html software=software %}
   {% endfor %}
 </div>
+
+<script src="{{ '/assets/js/software.js' | relative_url }}" defer></script>

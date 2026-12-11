@@ -579,4 +579,11 @@
 .software-card__resources li { margin: 0; }
 .software-card__resources a { border: 1px solid #b9c1c3; display: inline-block; font-weight: 700; min-height: 44px; padding: .5rem .7rem; text-decoration: none; }
 .software-card__resources a:hover, .software-card__resources a:focus-visible { border-color: var(--content-accent); text-decoration: underline; }
+.software-card__demo { border-top: 1px solid var(--content-border); grid-column: 1 / -1; min-width: 0; }
+.software-card__demo summary { box-sizing: border-box; color: var(--content-accent-text); cursor: pointer; font-weight: 700; min-height: 44px; padding: .75rem var(--content-card-padding); }
+.software-card__demo summary:hover { background: #f7f8f8; text-decoration: underline; }
+.software-card__demo summary:focus-visible { outline: 2px solid var(--content-accent); outline-offset: -2px; }
+.software-card__demo figure { margin: 0; padding: .5rem var(--content-card-padding) 1rem; }
+.software-card__demo video { background: #111; display: block; height: auto; margin: 0 auto; max-width: 720px; width: 100%; }
+.software-card__demo figcaption { color: #4b5558; line-height: 1.5; margin: .75rem auto 0; max-width: 720px; }
 @media (max-width: 850px) { .software-card { grid-template-columns: 1fr; } }

@@ -23,12 +23,13 @@ trap cleanup_staging 0
 trap 'exit 1' HUP INT TERM
 
 output_root="$staging_dir/assets/images"
+video_output_root="$staging_dir/assets/videos/software"
 publish_manifest="$staging_dir/publish-manifest"
 destination_manifest="$staging_dir/destination-manifest"
 portrait_stems="$staging_dir/portrait-stems"
 research_stems="$staging_dir/research-stems"
 
-mkdir -p "$output_root/people" "$output_root/lab" "$output_root/research"
+mkdir -p "$output_root/people" "$output_root/lab" "$output_root/research" "$output_root/software" "$video_output_root"
 : > "$publish_manifest"
 : > "$destination_manifest"
 : > "$portrait_stems"
@@ -197,6 +198,54 @@ for source_image in _media_sources/images/research/*; do
     previous_width=$output_width
   done
 done
+
+convert _media_sources/images/software/autorasor-overview.png \
+  -auto-orient -strip -resize '800x>' -quality 82 -define webp:method=6 \
+  "$output_root/software/autorasor-overview-800.webp"
+record_image \
+  "$output_root/software/autorasor-overview-800.webp" \
+  assets/images/software/autorasor-overview-800.webp 800x468
+
+autorasor_poster_source="$staging_dir/autorasor-poster-source.png"
+ffmpeg -y -loglevel error \
+  -ss 00:00:20 \
+  -i _media_sources/videos/autorasor-demo.mp4 \
+  -frames:v 1 \
+  "$autorasor_poster_source"
+convert "$autorasor_poster_source" \
+  -strip -resize '800x450>' -quality 82 -define webp:method=6 \
+  "$output_root/software/autorasor-demo-poster.webp"
+record_image \
+  "$output_root/software/autorasor-demo-poster.webp" \
+  assets/images/software/autorasor-demo-poster.webp 800x450
+
+ffmpeg -y -loglevel warning \
+  -i _media_sources/videos/autorasor-demo.mp4 \
+  -map 0:v:0 \
+  -map '0:a:0?' \
+  -c:v libx264 \
+  -preset medium \
+  -crf 30 \
+  -vf 'scale=960:-2' \
+  -pix_fmt yuv420p \
+  -c:a aac \
+  -b:a 96k \
+  -movflags +faststart \
+  "$video_output_root/autorasor-demo.mp4"
+video_codec=$(ffprobe \
+  -v error \
+  -select_streams v:0 \
+  -show_entries stream=codec_name \
+  -of default=noprint_wrappers=1:nokey=1 \
+  "$video_output_root/autorasor-demo.mp4")
+if [ "$video_codec" != h264 ]; then
+  echo "Generated AutoRASOR video does not contain an H.264 video stream." >&2
+  exit 1
+fi
+printf '%s\t%s\n' \
+  "$video_output_root/autorasor-demo.mp4" \
+  assets/videos/software/autorasor-demo.mp4 >> "$publish_manifest"
+printf '%s\n' assets/videos/software/autorasor-demo.mp4 >> "$destination_manifest"
 
 poster_source="$staging_dir/corrosion-map-poster-source.png"
 

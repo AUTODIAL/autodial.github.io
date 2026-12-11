@@ -156,12 +156,27 @@ class RenderedSiteTest < Minitest::Test
     end
   end
 
-  def test_software_catalog_preserves_autoeis_documentation
+  def test_software_catalog_includes_autorasor_demo_and_resources
     document = Nokogiri::HTML(File.read(File.join(SITE_ROOT, "software.html")))
-    assert_equal 2, document.css(".software-card").length
+    assert_equal 3, document.css(".software-card").length
     assert document.at_css('a[href="https://autodiallab.ca/AutoEIS/"]')
     assert document.at_css('img[src="/assets/images/software/autoeis.svg"]')
     assert document.at_css('img[src="/assets/images/software/autorec.svg"]')
+    autorasor = document.at_css("#software-autorasor")
+    refute_nil autorasor
+    assert autorasor.at_css('img[src="/assets/images/software/autorasor-overview-800.webp"]')
+    disclosure = autorasor.at_css("details.software-card__demo")
+    refute_nil disclosure
+    assert_equal "Watch demonstration (2:48)", disclosure.at_css("summary").text.strip
+    refute disclosure.has_attribute?("open")
+    video = disclosure.at_css('video[controls][preload="none"]')
+    refute_nil video
+    assert_equal "/assets/images/software/autorasor-demo-poster.webp", video["poster"]
+    assert_equal "/assets/videos/software/autorasor-demo.mp4", video.at_css("source")["src"]
+    assert autorasor.at_css('a[href="https://github.com/zzy-kevin/AutoRASOR"]')
+    assert autorasor.at_css('a[href="https://arxiv.org/abs/2609.22411"]')
+    assert_match(/SEM-FASTGym/, autorasor.at_css(".software-card__demo figcaption").text)
+    assert document.at_css('script[src="/assets/js/software.js"]')
   end
 
   def test_home_research_overview_reaches_illustrated_research_areas

@@ -198,14 +198,60 @@ class SiteUiTest < Minitest::Test
         scroll: document.documentElement.scrollWidth,
         cards: document.querySelectorAll(".software-card").length,
         autoeis: Boolean(document.querySelector('a[href="https://autodiallab.ca/AutoEIS/"]')),
+        demoCollapsed: (() => {
+          const demo = document.querySelector("#software-autorasor details");
+          return Boolean(demo && !demo.open &&
+            demo.getBoundingClientRect().height <= demo.querySelector("summary").getBoundingClientRect().height + 2);
+        })(),
         brokenImages: Array.from(document.querySelectorAll(".software-card img"))
           .filter((image) => !image.complete || image.naturalWidth === 0).length
       };
     JS
     assert_operator state.fetch("scroll"), :<=, state.fetch("viewport") + 1
-    assert_equal 2, state.fetch("cards")
+    assert_equal 3, state.fetch("cards")
     assert state.fetch("autoeis")
+    assert state.fetch("demoCollapsed")
     assert_equal 0, state.fetch("brokenImages")
+
+    browser.click("#software-autorasor summary")
+    expanded = browser.execute(<<~JS)
+      const demo = document.querySelector("#software-autorasor details");
+      const video = demo.querySelector("video");
+      return {
+        open: demo.open,
+        videoFits: video.getBoundingClientRect().width <= document.documentElement.clientWidth,
+        captionVisible: demo.querySelector("figcaption").getClientRects().length > 0
+      };
+    JS
+    assert expanded.fetch("open")
+    assert expanded.fetch("videoFits")
+    assert expanded.fetch("captionVisible")
+
+    playback = browser.execute_async(<<~JS)
+      const done = arguments[arguments.length - 1];
+      const video = document.querySelector("#software-autorasor video");
+      let settled = false;
+      const finish = (result) => {
+        if (settled) return;
+        settled = true;
+        done(result);
+      };
+      setTimeout(() => finish({played: false, error: "timeout"}), 10000);
+      video.muted = true;
+      video.play().then(() => finish({
+        played: !video.paused && video.readyState >= 2 && video.videoWidth > 0
+      })).catch((error) => finish({played: false, error: error.name}));
+    JS
+    assert playback.fetch("played"), "AutoRASOR demo did not play: #{playback['error']}"
+
+    browser.execute('document.querySelector("#software-autorasor summary").focus()')
+    browser.key(:enter)
+    assert browser.wait_until(timeout: 2) {
+      browser.execute(<<~JS)
+        const demo = document.querySelector("#software-autorasor details");
+        return !demo.open && demo.querySelector("video").paused;
+      JS
+    }, "Closing the demo with the keyboard did not stop playback"
   end
 
   def test_member_dialog_supports_mouse_and_backdrop_interactions

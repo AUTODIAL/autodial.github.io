@@ -32,3 +32,20 @@ packages:
         url: https://github.com/AUTODIAL/AutoREC
       - label: Related publication
         url: https://doi.org/10.1016/j.commatsci.2026.115242
+  - id: autorasor
+    name: AutoRASOR
+    category: Autonomous characterization
+    summary: AutoRASOR uses a vision foundation model and active learning to select informative regions and autonomously capture multiscale SEM micrographs of unfamiliar specimens.
+    image: /assets/images/software/autorasor-overview-800.webp
+    image_width: 800
+    image_height: 468
+    image_alt: Diagram of AutoRASOR's automated SEM operation and vision-model-guided selection of regions across magnifications.
+    video: /assets/videos/software/autorasor-demo.mp4
+    video_poster: /assets/images/software/autorasor-demo-poster.webp
+    video_label: Watch demonstration (2:48)
+    video_caption: "AutoRASOR captures micrographs from multiple specimens on a single wafer. An RL agent trained in SEM-FASTGym adjusts focus and stigmation at high magnification."
+    resources:
+      - label: GitHub repository
+        url: https://github.com/zzy-kevin/AutoRASOR
+      - label: Related publication
+        url: https://arxiv.org/abs/2609.22411

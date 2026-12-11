@@ -18,4 +18,16 @@
     </ul>
     {% endif %}
   </div>
+  {% if include.software.video %}
+  <details class="software-card__demo">
+    <summary>{{ include.software.video_label | default: 'Watch demonstration' }}</summary>
+    <figure>
+      <video width="960" height="540" controls preload="none" playsinline poster="{{ include.software.video_poster | relative_url }}" aria-describedby="software-demo-caption-{{ include.software.id }}">
+        <source src="{{ include.software.video | relative_url }}" type="video/mp4">
+        Your browser does not support embedded video. <a href="{{ include.software.video | relative_url }}">Download the demonstration video</a>.
+      </video>
+      <figcaption id="software-demo-caption-{{ include.software.id }}">{{ include.software.video_caption }}</figcaption>
+    </figure>
+  </details>
+  {% endif %}
 </article>
