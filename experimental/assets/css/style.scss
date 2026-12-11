@@ -577,7 +577,7 @@
 .software-card__summary { font-size: 1.05rem; line-height: 1.55; }
 .software-card__resources { display: flex; flex-wrap: wrap; gap: .6rem; list-style: none; margin: 1.2rem 0 0; padding: 0; }
 .software-card__resources li { margin: 0; }
-.software-card__resources a { border: 1px solid #b9c1c3; display: inline-block; font-weight: 700; min-height: 44px; padding: .5rem .7rem; text-decoration: none; }
+.software-card__resources a { align-items: center; border: 1px solid #b9c1c3; box-sizing: border-box; display: inline-flex; font-weight: 700; gap: .3rem; line-height: 1.2; min-height: 44px; padding: .3rem .7rem; text-decoration: none; }
 .software-card__resources a:hover, .software-card__resources a:focus-visible { border-color: var(--content-accent); text-decoration: underline; }
 .software-card__demo { border-top: 1px solid var(--content-border); grid-column: 1 / -1; min-width: 0; }
 .software-card__demo summary { box-sizing: border-box; color: var(--content-accent-text); cursor: pointer; font-weight: 700; min-height: 44px; padding: .75rem var(--content-card-padding); }
