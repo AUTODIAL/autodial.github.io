@@ -15,7 +15,6 @@
     <p><strong>All authors:</strong> {{ include.paper.authors | join: ', ' | escape }}</p>
   </div>
   <div class="news-card__links">
-    <a class="text-link" href="{{ '/publications' | relative_url }}#{{ include.paper.id }}">View in Publications <span aria-hidden="true">→</span></a>
-    <a class="text-link" href="{{ include.paper.doi_url | escape }}">Read paper (DOI) <span aria-hidden="true">↗</span></a>
+    <a class="text-link" href="{{ include.paper.doi_url | escape }}" target="_blank" rel="noopener noreferrer">Read paper <span aria-hidden="true">↗</span></a>
   </div>
 </article>

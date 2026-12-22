@@ -164,7 +164,7 @@ class SiteUiTest < Minitest::Test
     assert_operator layout.fetch("scroll"), :<=, layout.fetch("viewport") + 1
   end
 
-  def test_publication_news_expands_and_links_to_the_bibliography
+  def test_publication_news_expands_and_links_to_the_paper
     navigate("/news")
     state = browser.execute(<<~JS)
       const card = document.querySelector('.news-card[data-doi="10.1039/d4dd00203b"]');
@@ -175,14 +175,18 @@ class SiteUiTest < Minitest::Test
         expanded: button.getAttribute("aria-expanded"),
         citationVisible: !card.querySelector(".news-card__expanded").hidden,
         memberHref: card.querySelector(".news-card__congratulations a")?.getAttribute("href"),
-        publicationHref: card.querySelector('.news-card__links a')?.getAttribute("href")
+        paperHref: card.querySelector('.news-card__links a')?.getAttribute("href"),
+        paperTarget: card.querySelector('.news-card__links a')?.getAttribute("target"),
+        paperLabel: card.querySelector('.news-card__links a')?.textContent.replace("↗", "").trim()
       };
     JS
     assert_equal "September 2024", state.fetch("month")
     assert_equal "true", state.fetch("expanded")
     assert state.fetch("citationVisible")
     assert_equal "/group_members#daniel-persaud", state.fetch("memberHref")
-    assert_match(%r{\A/publications#publication-}, state.fetch("publicationHref"))
+    assert_equal "https://doi.org/10.1039/d4dd00203b", state.fetch("paperHref")
+    assert_equal "_blank", state.fetch("paperTarget")
+    assert_equal "Read paper", state.fetch("paperLabel")
 
     browser.set_window(width: 375, height: 812)
     overflow = browser.execute("document.documentElement.scrollWidth > document.documentElement.clientWidth + 1")

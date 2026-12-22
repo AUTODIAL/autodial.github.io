@@ -127,8 +127,12 @@ class RenderedSiteTest < Minitest::Test
     cards.each do |card|
       doi = card["data-doi"]
       refute_nil doi
-      assert card.at_css('a[href^="/publications#publication-"]'), "Missing bibliography link for #{doi}"
-      assert card.at_css('a[href^="https://doi.org/"]'), "Missing DOI link for #{doi}"
+      links = card.css(".news-card__links a")
+      assert_equal 1, links.length, "Expected one paper link for #{doi}"
+      assert_equal "https://doi.org/#{doi}", links.first["href"]
+      assert_equal "Read paper", links.first.text.delete("↗").strip
+      assert_equal "_blank", links.first["target"]
+      assert_equal %w[noopener noreferrer], links.first["rel"].split
     end
     ampere = document.at_css('.news-card[data-doi="10.1039/d4dd00203b"]')
     assert_equal "Daniel", ampere.at_css(".news-card__congratulations a").text.strip
@@ -138,7 +142,6 @@ class RenderedSiteTest < Minitest::Test
     refute_nil cantor
     assert_equal "April 2026", cantor.at_css("time").text.strip
     assert_equal %w[Changjun Daniel], cantor.css(".news-card__congratulations a").map { |link| link.text.strip }
-    assert_equal "/publications#publication-b2cde3e2e9f6", cantor.at_css('a[href^="/publications#publication-"]')["href"]
 
     trustworthy_ai = document.at_css('.news-card[data-doi="10.1038/s43588-026-01077-8"]')
     refute_nil trustworthy_ai
@@ -146,8 +149,6 @@ class RenderedSiteTest < Minitest::Test
     assert_equal %w[Benhour Ashley], trustworthy_ai.css(".news-card__congratulations a").map { |link| link.text.strip }
     assert_equal ["/group_members#benhour-amirian", "/group_members#ashley-dale"],
                  trustworthy_ai.css(".news-card__congratulations a").map { |link| link["href"] }
-    assert_equal "/publications#publication-05de227363de",
-                 trustworthy_ai.at_css('a[href^="/publications#publication-"]')["href"]
     assert_equal "https://doi.org/10.1038/s43588-026-01077-8",
                  trustworthy_ai.at_css('a[href^="https://doi.org/"]')["href"]
 
