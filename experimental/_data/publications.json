@@ -108,6 +108,23 @@
     "image": null
   },
   {
+    "id": "publication-05de227363de",
+    "title": "Building trustworthy AI for materials discovery from autonomous laboratories to Z-scores",
+    "authors": [
+      "Benhour Amirian",
+      "Ashley S. Dale",
+      "Sergei Kalinin",
+      "Jason Hattrick-Simpers"
+    ],
+    "venue": "Nature Computational Science",
+    "year": 2026,
+    "type": "journal",
+    "doi": "10.1038/s43588-026-01077-8",
+    "doi_url": "https://doi.org/10.1038/s43588-026-01077-8",
+    "links": [],
+    "image": null
+  },
+  {
     "id": "publication-4538b5822bb4",
     "title": "Developing and validating a high-throughput robotic system for the accelerated development of porous membranes",
     "authors": [
@@ -481,23 +498,6 @@
         "url": "https://autodiallab.ca/AutoEIS/"
       }
     ],
-    "image": null
-  },
-  {
-    "id": "publication-05de227363de",
-    "title": "Building Trustworthy AI for Materials Discovery: From Autonomous Laboratories to Z-scores",
-    "authors": [
-      "Benhour Amirian",
-      "Ashley S. Dale",
-      "Sergei Kalinin",
-      "Jason Hattrick-Simpers"
-    ],
-    "venue": "arXiv",
-    "year": 2025,
-    "type": "preprint",
-    "doi": "10.48550/arxiv.2512.01080",
-    "doi_url": "https://doi.org/10.48550/arxiv.2512.01080",
-    "links": [],
     "image": null
   },
   {

@@ -1,3 +1,18 @@
 {
-  "records": []
+  "records": [
+    {
+      "id": null,
+      "doi": "10.1038/s43588-026-01077-8",
+      "title": "Building trustworthy AI for materials discovery from autonomous laboratories to Z-scores",
+      "authors": [
+        "Benhour Amirian",
+        "Ashley S. Dale",
+        "Sergei Kalinin",
+        "Jason Hattrick-Simpers"
+      ],
+      "venue": "Nature Computational Science",
+      "year": 2026,
+      "landing_page_url": null
+    }
+  ]
 }

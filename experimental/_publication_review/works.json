@@ -44,9 +44,22 @@
       "id": "work-05de227363de",
       "site_id": "publication-05de227363de",
       "version_ids": [
-        "doi:10.48550/arxiv.2512.01080"
+        "doi:10.48550/arxiv.2512.01080",
+        "doi:10.1038/s43588-026-01077-8"
       ],
-      "matches": []
+      "matches": [
+        {
+          "from": "doi:10.48550/arxiv.2512.01080",
+          "to": "doi:10.1038/s43588-026-01077-8",
+          "method": "manual",
+          "reviewer": "Codex source review of user-supplied journal link",
+          "note": "The Nature Computational Science article published 2026-12-18 and arXiv:2512.01080 have the same four authors, title, and GIFTERS framework; user identified the journal publication. Sources: https://www.nature.com/articles/s43588-026-01077-8 and https://arxiv.org/abs/2512.01080",
+          "reviewed_on": "2026-12-22"
+        }
+      ],
+      "retired_work_ids": [
+        "work-80b9bbaf4c08"
+      ]
     },
     {
       "id": "work-069a9e2a3241",

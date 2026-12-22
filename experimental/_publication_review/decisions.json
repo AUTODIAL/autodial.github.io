@@ -344,6 +344,13 @@
       "reviewer": "Website maintainer request; Codex source review",
       "note": "Website maintainer requested inclusion of this collaboration. Elsevier publisher record and NIST-hosted manuscript confirm Kangming Li and Jason Hattrick-Simpers as coauthors, International Journal of Heat and Mass Transfer 2025, and DOI: https://www.sciencedirect.com/science/article/pii/S0017931025006180 ; https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=956947",
       "reviewed_on": "2026-12-02"
+    },
+    "doi:10.1038/s43588-026-01077-8": {
+      "status": "approved",
+      "type": "journal",
+      "reviewer": "User request; Codex publisher source review; PI editorial review pending",
+      "note": "Nature Computational Science publisher record confirms this 2026-12-18 Perspective, its DOI, four authors, Toronto affiliation for Benhour Amirian, Ashley S. Dale and Jason Hattrick-Simpers, and the PI contribution: https://www.nature.com/articles/s43588-026-01077-8",
+      "reviewed_on": "2026-12-22"
     }
   }
 }

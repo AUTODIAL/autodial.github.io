@@ -123,7 +123,7 @@ class RenderedSiteTest < Minitest::Test
   def test_publication_news_links_to_approved_papers
     document = Nokogiri::HTML(File.read(File.join(SITE_ROOT, "news.html")))
     cards = document.css(".news-card--publication")
-    assert_equal 22, cards.length
+    assert_equal 23, cards.length
     cards.each do |card|
       doi = card["data-doi"]
       refute_nil doi
@@ -139,6 +139,24 @@ class RenderedSiteTest < Minitest::Test
     assert_equal "April 2026", cantor.at_css("time").text.strip
     assert_equal %w[Changjun Daniel], cantor.css(".news-card__congratulations a").map { |link| link.text.strip }
     assert_equal "/publications#publication-b2cde3e2e9f6", cantor.at_css('a[href^="/publications#publication-"]')["href"]
+
+    trustworthy_ai = document.at_css('.news-card[data-doi="10.1038/s43588-026-01077-8"]')
+    refute_nil trustworthy_ai
+    assert_equal "December 2026", trustworthy_ai.at_css("time").text.strip
+    assert_equal %w[Benhour Ashley], trustworthy_ai.css(".news-card__congratulations a").map { |link| link.text.strip }
+    assert_equal ["/group_members#benhour-amirian", "/group_members#ashley-dale"],
+                 trustworthy_ai.css(".news-card__congratulations a").map { |link| link["href"] }
+    assert_equal "/publications#publication-05de227363de",
+                 trustworthy_ai.at_css('a[href^="/publications#publication-"]')["href"]
+    assert_equal "https://doi.org/10.1038/s43588-026-01077-8",
+                 trustworthy_ai.at_css('a[href^="https://doi.org/"]')["href"]
+
+    bibliography = Nokogiri::HTML(File.read(File.join(SITE_ROOT, "publications.html")))
+    journal = bibliography.at_css("#publication-05de227363de")
+    assert_equal "journal", journal["data-publication-type"]
+    assert_equal "Nature Computational Science", journal.at_css(".publication-card__venue cite").text.strip
+    assert_equal "10.1038/s43588-026-01077-8", journal.at_css(".publication-card__doi a").text.strip
+    assert_equal 1, bibliography.css("#publication-05de227363de").length
 
     alumni_papers = {
       "10.1039/d5dd00285k" => ["Shayan", "shayan-mousavi", "October 2025"],
