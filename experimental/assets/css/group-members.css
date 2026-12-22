@@ -1,5 +1,6 @@
 :root {
-  --accent-color: #ea580c;
+  --accent-color: var(--content-accent);
+  --accent-text: var(--content-accent-text);
   --accent-light: #fed7aa;
   --accent-gradient: linear-gradient(135deg, #ea580c, #dc2626);
 }
@@ -12,7 +13,7 @@
 
 .member-section h3 {
   border-bottom: 3px solid var(--accent-color);
-  color: var(--accent-color);
+  color: var(--accent-text);
   margin: 2rem 0 1.5rem;
   padding-bottom: 0.5rem;
   position: relative;
@@ -139,7 +140,7 @@
 }
 
 .person-title {
-  color: var(--accent-color);
+  color: var(--accent-text);
   display: block;
   font-size: 0.9em;
   font-weight: 500;
@@ -190,7 +191,7 @@
 .modal-close {
   background: transparent;
   border: 0;
-  color: var(--accent-color);
+  color: var(--accent-text);
   cursor: pointer;
   float: right;
   font-size: 32px;
@@ -231,7 +232,7 @@
 }
 
 .modal-title {
-  color: var(--accent-color);
+  color: var(--accent-text);
   font-size: 16px;
   font-weight: 600;
   margin-bottom: 20px;
